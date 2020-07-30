@@ -1,7 +1,6 @@
 The `ircbot.py` expects the configuration file to be in the format:
 ```INI
 [api]
-[api]
 email=bot-email-address@zulipchat.com
 key=yourapikey
 site=https://yourdomain.zulipchat.com
