@@ -1,4 +1,4 @@
-The `ircbot.py` expects the configuration file to be in the format:
+The `ircbot.py` script expects the configuration file to be in the format:
 ```INI
 [api]
 email=emailaddress@zulipchat.com
