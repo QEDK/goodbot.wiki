@@ -4,6 +4,8 @@
   * [Real-time events](https://github.com/QEDK/goodbot/wiki/goodbot:-Real-time-events)
   * [Processing messages](https://github.com/QEDK/goodbot/wiki/goodbot:-Processing-messages)
   * [Templates](https://github.com/QEDK/goodbot/wiki/goodbot:-Templates)
+* ircbot
+  * [Configuration](https://github.com/QEDK/goodbot/wiki/ircbot:-Configuration)
 * Toolforge
   * [Python runtimes](https://github.com/QEDK/goodbot/wiki/Python-runtimes)
   * [Building dependencies](https://github.com/QEDK/goodbot/wiki/Building-dependencies)
