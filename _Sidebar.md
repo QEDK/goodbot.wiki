@@ -1,4 +1,5 @@
 * [Home](https://github.com/QEDK/goodbot/wiki)
+ * [Building dependencies](https://github.com/QEDK/goodbot/wiki/Building-dependencies)
 * goodbot
   * [Configuration](https://github.com/QEDK/goodbot/wiki/goodbot:-Configuration)
   * [Real-time events](https://github.com/QEDK/goodbot/wiki/goodbot:-Real-time-events)
@@ -13,4 +14,3 @@
   * [Workflow](https://github.com/QEDK/goodbot/wiki/Web-app:-Workflow)
 * Toolforge
   * [Python runtimes](https://github.com/QEDK/goodbot/wiki/Python-runtimes)
-  * [Building dependencies](https://github.com/QEDK/goodbot/wiki/Building-dependencies)
