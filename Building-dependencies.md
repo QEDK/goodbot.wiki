@@ -2,7 +2,7 @@ The shell scripts executed by the pod (present at the tool root) automatically c
 The dependencies of `parsebot` are stored in `requirements-parsebot.txt` and dependencies of the web app are stored in `requirements-web.txt`. 
 
 ## Issues
-For some dependencies, building with `setup.py` may fail with `error: invalid command 'bdist_wheel'`. This problem can be resolved by installing and upgrading `setuptools` and `wheel` before proceeding to install other dependencies, like:
+For some dependencies, building with `setup.py` in Toolforge may fail with `error: invalid command 'bdist_wheel'`. This problem can be resolved by installing and upgrading `setuptools` and `wheel` before proceeding to install other dependencies, like:
 ```bash
 $ pip3 install --upgrade setuptools wheel
 ```
