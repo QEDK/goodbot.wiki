@@ -4,3 +4,4 @@ export gitpat = <GitHub PAT>
 # on Windows:
 set gitpat = <GitHub PAT>
 ```
+By default, the bot keeps a copy of `projects.json` outside version control and automatically creates and deletes the `parsebot` branch once before pull requests are created and after they are closed respectively.
