@@ -9,7 +9,7 @@
 * parsebot
   * [Configuration](https://github.com/QEDK/goodbot/wiki/parsebot:-Configuration)
 * Web app
-  * [Configuration](https://github.com/QEDK/goodbot/wiki/Web app:-Configuration)
+  * [Configuration](https://github.com/QEDK/goodbot/wiki/Web-app:-Configuration)
 * Toolforge
   * [Python runtimes](https://github.com/QEDK/goodbot/wiki/Python-runtimes)
   * [Building dependencies](https://github.com/QEDK/goodbot/wiki/Building-dependencies)
