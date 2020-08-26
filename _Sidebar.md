@@ -14,3 +14,4 @@
   * [Workflow](https://github.com/QEDK/goodbot/wiki/Web-app:-Workflow)
 * Toolforge
   * [Python runtimes](https://github.com/QEDK/goodbot/wiki/Python-runtimes)
+* [Style guidelines](https://github.com/QEDK/goodbot/wiki/Style-guidelines)
