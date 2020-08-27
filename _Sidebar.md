@@ -15,3 +15,4 @@
 * Toolforge
   * [Python runtimes](https://github.com/QEDK/goodbot/wiki/Python-runtimes)
 * [Style guidelines](https://github.com/QEDK/goodbot/wiki/Style-guidelines)
+* [GNU Free Documentation License](https://github.com/QEDK/goodbot/wiki/GNU-Free-Documentation-License)
